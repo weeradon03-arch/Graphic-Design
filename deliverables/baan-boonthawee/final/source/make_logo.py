@@ -48,21 +48,22 @@ bites = [Point(10 + 80 * i / 8, y).buffer(3.2, 48) for i in range(9) for y in (6
 stamp = outer.difference(unary_union(bites))
 paper_in = box(17, 13, 83, 87)
 frame = stamp.difference(paper_in)
-building = unary_union([box(21, 21, 79, 26), box(24, 25, 76, 87.6)])
+building = unary_union([box(21, 21, 79, 26), box(24, 25, 76, 89)])
 WIN = [(30, 33, 0), (54, 33, 1), (30, 56, 0), (54, 56, 0)]
 wins_unlit = unary_union([box(x, y, x + 16, y + 17) for x, y, l in WIN if not l])
 win_lit = box(54, 33, 70, 50)
-door = arch(50, 87.6, 12, 80 - 6)  # top of arch at 74 like draft (v-7 from 87, radius 6)
+door = arch(50, 89, 12, 80 - 6)  # top of arch at 74 like draft (v-7 from 87, radius 6)
 
 def ring(g, t):
     return g.difference(g.buffer(-t, join_style=2))
 
 S = rough(stamp)
-INKG = rough(unary_union([frame, building]).difference(unary_union([wins_unlit, win_lit, door])))
-LITG = rough(win_lit)
-HOLES = rough(unary_union([wins_unlit, door]))
+FR = rough(frame)  # only the stamp frame keeps the hand-drawn wobble
+INKG = unary_union([FR, building.difference(unary_union([wins_unlit, win_lit, door]))])
+LITG = win_lit
+HOLES = unary_union([wins_unlit, door])
 # one-colour: unlit windows/door become thin outlines, lit window = open hole
-MONO = rough(unary_union([frame, building]).difference(unary_union([win_lit, ring(wins_unlit, 1.4), ring(door, 1.4)])))
+MONO = unary_union([FR, building.difference(unary_union([win_lit, ring(wins_unlit, 1.4), ring(door, 1.4)]))])
 # reverse (on ink): frame + building in paper colour, inner paper area transparent (= background ink)
 REV = INKG
 REV_UNLIT = HOLES
