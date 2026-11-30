@@ -52,7 +52,7 @@ building = unary_union([box(21, 21, 79, 26), box(24, 25, 76, 89)])
 WIN = [(30, 33, 0), (54, 33, 1), (30, 56, 0), (54, 56, 0)]
 wins_unlit = unary_union([box(x, y, x + 16, y + 17) for x, y, l in WIN if not l])
 win_lit = box(54, 33, 70, 50)
-door = arch(50, 89, 12, 80 - 6)  # top of arch at 74 like draft (v-7 from 87, radius 6)
+door = arch(50, 86.3, 12, 80 - 6)  # bottom stays above the wobbly frame edge (87 ± .55) so it is a straight line  # top of arch at 74 like draft (v-7 from 87, radius 6)
 
 def ring(g, t):
     return g.difference(g.buffer(-t, join_style=2))
