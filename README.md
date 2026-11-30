@@ -14,7 +14,7 @@
 ```
 .claude/skills/          สกิลทั้ง 4 ตัว
 brands/_template/        แม่แบบ brief / ci / feedback-log
-brands/<brand>/          ข้อมูลของแต่ละแบรนด์ (เริ่มด้วย cafe-boonthawee, success-laundry)
+brands/<brand>/          ข้อมูลของแต่ละแบรนด์ (เริ่มด้วย cafe-boonthawee, success-laundry, baan-boonthawee)
 refs/style-library.md    คลังสไตล์จาก Pinterest ของผู้ใช้ (ข้อความ)
 refs/seen-pins.json      pin ที่ดูแล้ว ใช้หา pin ใหม่
 docs/skill-gaps.md       สิ่งที่ยังขาดและแผนต่อไป

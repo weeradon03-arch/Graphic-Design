@@ -1,0 +1,244 @@
+<title>Baan Boonthawee Motion Logo</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Trirong:wght@500&family=IBM+Plex+Sans+Thai:wght@400;500&display=swap">
+<style>
+/* Layout: one 16:9 stage that plays the logo, a quiet control strip underneath. Brand colours from the CI guide. */
+:root{
+  --ink:#1C1A17; --paper:#F5F2EC; --lamp:#F7BC4B;
+  --bg:#ECE8E0; --fg:#1C1A17; --muted:#6B655C; --line:#D6D0C5; --chip:#F5F2EC;
+  --f-mark:"Young Serif", Georgia, "Times New Roman", serif;
+  --f-thai:"Trirong", "Noto Serif Thai", serif;
+  --f-ui:"IBM Plex Sans Thai", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#121110;--fg:#EDE9E1;--muted:#9C958A;--line:#34302B;--chip:#1E1C19;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121110;--fg:#EDE9E1;--muted:#9C958A;--line:#34302B;--chip:#1E1C19;color-scheme:dark}
+html,body{height:auto}
+body{background:var(--bg);color:var(--fg);font-family:var(--f-ui);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:28px 40px}
+.wrap{max-width:1100px;margin:0 auto;display:flex;flex-direction:column;gap:16px}
+header{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+h1{font-family:var(--f-mark);font-weight:400;font-size:clamp(18px,2.4vw,24px);letter-spacing:.14em;margin:0;text-transform:uppercase}
+h1 span{font-family:var(--f-ui);letter-spacing:0;text-transform:none;font-size:.7em;color:var(--muted);margin-left:.6em}
+.meta{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+
+/* ---------- stage ---------- */
+.stage{--sbg:var(--paper);--sfg:var(--ink);--shole:var(--paper);position:relative;width:100%;aspect-ratio:16/9;max-width:100%;background:var(--sbg);container-type:inline-size;overflow:hidden;border:1px solid var(--line)}
+.stage.inv{--sbg:var(--ink);--sfg:var(--paper);--shole:var(--ink)}
+.stage.clear{background:transparent;border:0}
+.stage.markonly .word,.stage.markonly .thai{display:none}
+.stage.markonly .mark{width:29cqw}
+.stage.sq{aspect-ratio:1/1;max-width:min(100%,520px);margin-inline:auto}
+.stage.sq .mark{width:48cqw}
+.stage.round{border-radius:50%}
+.lockup{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.mark{width:18.5cqw;height:auto;overflow:visible;display:block}
+.word{margin-top:3cqw;font-family:var(--f-mark);font-size:4.05cqw;line-height:1;color:var(--sfg);white-space:nowrap;display:flex;justify-content:center}
+.word i{font-style:normal;display:inline-block;will-change:transform,opacity}
+.thai{margin-top:1.2cqw;font-family:var(--f-thai);font-weight:500;font-size:2.6cqw;line-height:1.3;color:var(--sfg);will-change:transform,opacity}
+
+/* ---------- controls ---------- */
+.bar{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
+.btn{font:500 14px/1 var(--f-ui);padding:10px 16px;border-radius:999px;border:1px solid var(--fg);background:var(--fg);color:var(--bg);cursor:pointer}
+.btn:focus-visible,.seg button:focus-visible,input[type=range]:focus-visible{outline:2px solid var(--lamp);outline-offset:2px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px;background:var(--chip)}
+.seg button{font:400 13px/1 var(--f-ui);padding:8px 12px;border:0;border-radius:999px;background:transparent;color:var(--muted);cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--fg);color:var(--bg)}
+.scrub{flex:1 1 220px;display:flex;align-items:center;gap:10px;min-width:0}
+.scrub input{flex:1;min-width:0;accent-color:var(--lamp)}
+.scrub output{font:400 12px/1 var(--f-ui);font-variant-numeric:tabular-nums;color:var(--muted);width:4.5em;text-align:right}
+.beats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.beats div{background:var(--bg);padding:12px 14px;font-size:13px;line-height:1.5;min-width:0}
+.beats b{display:block;font:400 11px/1.4 var(--f-ui);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-variant-numeric:tabular-nums}
+body.capture{padding:0;margin:0;background:transparent}
+body.capture .wrap{max-width:none;gap:0}
+body.capture header,body.capture .bar,body.capture .beats{display:none}
+body.capture .stage{border:0;max-width:none;border-radius:0}
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>Baan Boonthawee <span>โมชั่นโลโก้</span></h1>
+    <div class="meta" id="meta">6 วินาที · 16:9</div>
+  </header>
+
+  <div class="stage" id="stage" aria-label="Animated Baan Boonthawee logo">
+    <div class="lockup">
+      <svg class="mark" viewBox="524 210 152 166" aria-hidden="true">
+        <defs>
+          <clipPath id="cpInner"><rect x="544.5" y="233" width="111" height="127.2"/></clipPath>
+          <clipPath id="cpInner2"><rect x="544.5" y="233" width="111" height="127.2"/></clipPath>
+          <mask id="mFrame" maskUnits="userSpaceOnUse" x="500" y="190" width="200" height="200">
+            <rect x="500" y="190" width="200" height="200" fill="#fff"/>
+            <rect x="544.5" y="233" width="111" height="127.2" fill="#000"/>
+          </mask>
+          <filter id="fGlow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="7"/></filter>
+          <path id="pInk" fill-rule="evenodd" d="__OUTER__ __BAND__"/>
+        </defs>
+        <g id="gStamp">
+          <path d="__OUTER__" fill="var(--shole)"/>
+          <use id="frameL" href="#pInk" fill="var(--sfg)" mask="url(#mFrame)"/>
+          <use id="fullL" href="#pInk" fill="var(--sfg)" style="display:none"/>
+          <g clip-path="url(#cpInner)">
+            <g id="gBuild">
+              <use id="buildL" href="#pInk" fill="var(--sfg)" clip-path="url(#cpInner2)"/>
+              <path id="wBL" d="__WBL__" fill="var(--shole)"/>
+              <path id="wBR" d="__WBR__" fill="var(--shole)"/>
+              <path id="wTL" d="__WTL__" fill="var(--shole)"/>
+              <path id="door" d="__DOOR__" fill="var(--shole)"/>
+              <rect id="glow" x="606" y="262" width="30" height="31" fill="var(--lamp)" filter="url(#fGlow)" opacity="0"/>
+              <path id="lamp" d="__LAMP__" fill="var(--lamp)" opacity="0"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+      <div class="word" id="word" aria-label="BAAN BOONTHAWEE"></div>
+      <div class="thai" id="thai">บ้านบุญทวี</div>
+    </div>
+  </div>
+
+  <div class="bar">
+    <button class="btn" id="play" type="button">เล่นอีกครั้ง</button>
+    <div class="seg" role="group" aria-label="แบบโลโก้">
+      <button type="button" data-l="full" aria-pressed="true">แนวตั้ง</button>
+      <button type="button" data-l="mark" aria-pressed="false">แสตมป์อย่างเดียว</button>
+      <button type="button" data-l="line" aria-pressed="false">Line OA</button>
+    </div>
+    <div class="seg" role="group" aria-label="พื้นหลัง">
+      <button type="button" id="vPaper" aria-pressed="true">หลัก · ขาวนวล</button>
+      <button type="button" id="vInk" aria-pressed="false">กลับด้าน · ดำ</button>
+    </div>
+    <label class="scrub" for="t"><span class="meta">เวลา</span><input id="t" type="range" min="0" max="5.5" step="0.01" value="5.5"><output id="tOut">5.50 s</output></label>
+  </div>
+
+  <div class="beats">
+    <div><b>0.15 – 0.8 s</b>แสตมป์กดลงบนกระดาษ แล้วเด้งกลับเข้าที่</div>
+    <div><b>0.7 – 1.5 s</b>ตึกอพาร์ทเม้นท์ค่อยๆ ยกตัวขึ้นจากขอบล่าง</div>
+    <div><b>1.4 – 2.0 s</b>หน้าต่างสามบานกับประตูเปิดทีละช่อง</div>
+    <div><b>2.1 – 2.7 s</b>ไฟหน้าต่างบานเดียวกะพริบแล้วติด มีคนรอกลับบ้าน</div>
+    <div><b>2.6 – 3.8 s</b>ชื่อแบรนด์ไล่ระยะตัวอักษรเข้าหา tracking +140 แล้วชื่อไทยตามมา</div>
+  </div>
+</div>
+
+<script>
+(() => {
+  const Q = new URLSearchParams(location.search);
+  const DUR = 5.5;
+  const $ = id => document.getElementById(id);
+  const stage = $('stage'), word = $('word'), thai = $('thai');
+  if (Q.has('capture')) document.body.classList.add('capture');
+  if (Q.get('v') === 'ink') stage.classList.add('inv');
+  if (Q.has('clear')) stage.classList.add('clear');
+  const LAYOUTS = { full: { cls: [], dur: 5.5, meta: '6 วินาที · 16:9' }, mark: { cls: ['markonly'], dur: 3.5, meta: '4 วินาที · 16:9' }, line: { cls: ['markonly', 'sq', 'round'], dur: 3.5, meta: '4 วินาที · 1:1 · วงกลมคือส่วนที่ Line OA ครอปเป็นรูปโปรไฟล์' } };
+  let DURL = 5.5;
+  function setLayout(k) {
+    const L = LAYOUTS[k] || LAYOUTS.full;
+    stage.classList.remove('markonly', 'sq', 'round'); L.cls.forEach(c => stage.classList.add(c));
+    DURL = L.dur; const m = $('meta'); if (m) m.textContent = L.meta;
+    const r = $('t'); if (r) r.max = L.dur;
+    document.querySelectorAll('[data-l]').forEach(b => b.setAttribute('aria-pressed', b.dataset.l === k));
+  }
+  setLayout(Q.get('layout') || 'full');
+
+  const TEXT = 'BAAN BOONTHAWEE';
+  const letters = [...TEXT].map(ch => { const s = document.createElement('i'); s.textContent = ch === ' ' ? ' ' : ch; word.appendChild(s); return s; });
+
+  // easing
+  const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+  const seg = (t, a, b) => clamp((t - a) / (b - a));
+  const outCubic = x => 1 - Math.pow(1 - x, 3);
+  const outQuint = x => 1 - Math.pow(1 - x, 5);
+  const inOut = x => x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
+  const outBack = (x, s = 2.2) => 1 + (s + 1) * Math.pow(x - 1, 3) + s * Math.pow(x - 1, 2);
+  const lerp = (a, b, x) => a + (b - a) * x;
+  const C = { x: 600, y: 293 }; // stamp centre in SVG units
+
+  const gStamp = $('gStamp'), gBuild = $('gBuild'), lamp = $('lamp'), glow = $('glow');
+  const centres = { wBL: [578.5, 318.95], wBR: [621.5, 318.95], wTL: [578.5, 277.75], door: [600, 348] };
+
+  function popAround(el, cx, cy, s) {
+    el.setAttribute('transform', `translate(${cx} ${cy}) scale(${s}) translate(${-cx} ${-cy})`);
+  }
+
+  function render(t) {
+    // 1. stamp press: drops in large, overshoots below 1, settles
+    const a = seg(t, 0.15, 0.8);
+    let s;
+    if (a < 0.45) s = lerp(1.22, 0.955, inOut(a / 0.45));
+    else s = lerp(0.955, 1, outCubic((a - 0.45) / 0.55));
+    const op = outCubic(seg(t, 0.15, 0.32));
+    gStamp.setAttribute('transform', `translate(${C.x} ${C.y}) scale(${s}) translate(${-C.x} ${-C.y})`);
+    gStamp.style.opacity = op;
+
+    // 2. building rises inside the frame
+    const b = outQuint(seg(t, 0.7, 1.5));
+    gBuild.setAttribute('transform', `translate(0 ${lerp(130, 0, b)})`);
+    const settled = b >= 1; // swap to the single original path so no seam remains
+    $('fullL').style.display = settled ? '' : 'none';
+    $('frameL').style.display = $('buildL').style.display = settled ? 'none' : '';
+
+    // 3. windows + door open one after another
+    ['wBL', 'wBR', 'wTL', 'door'].forEach((id, i) => {
+      const x = seg(t, 1.4 + i * 0.11, 1.4 + i * 0.11 + 0.34);
+      const el = $(id); const [cx, cy] = centres[id];
+      popAround(el, cx, cy, x <= 0 ? 0 : outBack(x));
+    });
+
+    // 4. the lamp flickers on
+    const lt = t - 2.1;
+    let lo = 0;
+    if (lt > 0) {
+      const keys = [[0, 0], [0.05, .85], [0.10, .15], [0.17, .7], [0.22, .25], [0.36, 1]];
+      lo = 1;
+      for (let k = 1; k < keys.length; k++) {
+        if (lt <= keys[k][0]) { const [t0, v0] = keys[k - 1], [t1, v1] = keys[k]; lo = lerp(v0, v1, (lt - t0) / (t1 - t0)); break; }
+      }
+    }
+    lamp.setAttribute('opacity', lo.toFixed(3));
+    // a warm spill that swells with the lamp and leaves the final logo clean
+    const g = lt <= 0 ? 0 : lo * (1 - outCubic(seg(t, 2.6, 3.9)));
+    glow.setAttribute('opacity', (g * 0.9).toFixed(3));
+
+    // 5. wordmark tracks in to +140 (0.14em)
+    const n = letters.length, mid = (n - 1) / 2;
+    letters.forEach((el, i) => {
+      const d = Math.abs(i - mid) / mid; // outer letters travel further
+      const x = seg(t, 2.6 + (1 - d) * 0.12, 3.5 + (1 - d) * 0.12);
+      const e = outQuint(x);
+      const dir = i < mid ? -1 : i > mid ? 1 : 0;
+      const spread = lerp(0.55, 0, e) * (i - mid); // in em
+      el.style.transform = `translateX(${spread * 0.42}em)`;
+      el.style.opacity = outCubic(seg(x, 0, 0.6)).toFixed(3);
+      el.style.marginRight = i === n - 1 ? '0' : '0.14em';
+    });
+    const th = outCubic(seg(t, 3.15, 3.85));
+    thai.style.opacity = th.toFixed(3);
+    thai.style.transform = `translateY(${lerp(0.45, 0, th)}em)`;
+  }
+
+  window.seek = t => render(t);
+  window.DUR = DUR;
+
+  // ---------- playback ----------
+  const range = $('t'), out = $('tOut');
+  let raf = 0, t0 = 0;
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function show(t) { render(t); range.value = t; out.textContent = t.toFixed(2) + ' s'; }
+  function play() {
+    cancelAnimationFrame(raf);
+    if (reduce) { show(DURL); return; }
+    t0 = performance.now();
+    const step = now => { const t = Math.min(DURL, (now - t0) / 1000); show(t); if (t < DURL) raf = requestAnimationFrame(step); };
+    raf = requestAnimationFrame(step);
+  }
+  range.addEventListener('input', () => { cancelAnimationFrame(raf); show(+range.value); });
+  $('play').addEventListener('click', play);
+  const setV = inv => { stage.classList.toggle('inv', inv); $('vPaper').setAttribute('aria-pressed', !inv); $('vInk').setAttribute('aria-pressed', inv); play(); };
+  document.querySelectorAll('[data-l]').forEach(b => b.addEventListener('click', () => { setLayout(b.dataset.l); if (b.dataset.l === 'line') setV(true); else play(); }));
+  $('vPaper').addEventListener('click', () => setV(false));
+  $('vInk').addEventListener('click', () => setV(true));
+
+  show(DURL); // complete logo at rest for thumbnails
+  if (!Q.has('capture')) (document.fonts ? document.fonts.ready : Promise.resolve()).then(() => setTimeout(play, 250));
+})();
+</script>
