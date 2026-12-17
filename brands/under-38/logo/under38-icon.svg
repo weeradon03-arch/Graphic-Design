@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><style>@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@144,800,50&amp;family=DM+Serif+Display:ital@1&amp;family=Archivo:wdth,wght@125,800&amp;display=swap');
+.it{font-family:'DM Serif Display',serif;font-style:italic}.rm{font-family:Fraunces,serif;font-weight:800;font-variation-settings:'SOFT' 50,'opsz' 144}.cap{font-family:Archivo,sans-serif;font-stretch:125%;font-weight:800}</style><defs><clipPath id="c"><circle cx="100" cy="100" r="100"/></clipPath></defs><circle cx="100" cy="100" r="100" fill="#5F6B35"/><g clip-path="url(#c)"><g transform="translate(-125 2) scale(1.5)"><g id="cat-mark">
+<path d="M122 200 C92 200 54 202 28 205 C18 206 16 214 25 215 C62 216 100 214 126 212 Z" fill="#161616"/>
+<path d="M126 104 C104 116 94 150 96 182 C97 200 108 212 124 212 H180 C190 212 194 204 190 194 C188 176 184 152 178 130 C176 118 172 110 168 104 Z" fill="#161616"/>
+<path d="M172 122 C196 126 222 132 244 138 C255 141 253 155 242 154 C220 152 196 150 174 148 Z" fill="#161616"/>
+<path d="M112 70 C110 54 112 40 118 30 C126 36 132 42 136 46 C146 44 156 44 166 46 C170 40 176 34 184 30 C188 42 190 56 188 70 C192 86 186 100 172 106 C160 112 136 112 124 106 C112 100 108 86 112 70 Z" fill="#161616"/>
+<circle cx="136" cy="75" r="11.5" fill="#EBC45A"/><circle cx="166" cy="75" r="11.5" fill="#EBC45A"/>
+<path d="M123 73 C128 66 144 64 149 70 L149 63 H123 Z M153 70 C158 64 174 66 179 73 V63 H153 Z" fill="#161616"/>
+<ellipse cx="137" cy="79" rx="4.6" ry="4.2" fill="#161616"/><ellipse cx="167" cy="79" rx="4.6" ry="4.2" fill="#161616"/>
+<path d="M148 89 h6 l-3 3.4 Z" fill="#FBF8F1"/>
+<path d="M151 93 q4 3.5 9 -0.5" fill="none" stroke="#FBF8F1" stroke-width="1.8" stroke-linecap="round"/>
+<g fill="none" stroke="#FBF8F1" stroke-width="1.8" stroke-linecap="round">
+<path d="M110 198 C102 178 110 160 128 163 C138 165 141 176 137 188"/>
+<path d="M160 152 C162 172 164 192 166 210"/>
+<path d="M236 142 l3 9 M244 141 l3 9"/>
+</g>
+<path d="M226 120 q8 3 10 12 M238 116 q8 3 10 12" fill="none" stroke="#161616" stroke-width="2.4" stroke-linecap="round"/>
+<g transform="rotate(38 272 152)">
+<path d="M258 132 H286 L282 176 H262 Z" fill="#FBF8F1" stroke="#161616" stroke-width="3" stroke-linejoin="round"/>
+<rect x="258.5" y="146" width="26.6" height="13" fill="#5F6B35" stroke="#161616" stroke-width="2.4"/>
+<path d="M254 124 H290 C292 124 292 132 290 132 H254 C252 132 252 124 254 124 Z" fill="#161616"/>
+<rect x="266" y="119" width="12" height="6" rx="2" fill="#161616"/>
+</g>
+<path d="M300 150 C305 156 306 162 302 166 C298 162 297 156 300 150 Z" fill="#161616"/>
+<path d="M308 166 C311 170 311 174 308 176 C305 174 305 170 308 166 Z" fill="#161616"/>
+<circle cx="296" cy="180" r="2.6" fill="#161616"/><circle cx="304" cy="188" r="1.8" fill="#161616"/>
+</g></g></g></svg>

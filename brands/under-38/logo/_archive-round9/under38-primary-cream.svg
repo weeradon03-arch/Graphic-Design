@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 270"><style>@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@144,800,50&amp;family=DM+Serif+Display:ital@1&amp;family=Archivo:wdth,wght@125,800&amp;display=swap');
+.it{font-family:'DM Serif Display',serif;font-style:italic}.rm{font-family:Fraunces,serif;font-weight:800;font-variation-settings:'SOFT' 50,'opsz' 144}.cap{font-family:Archivo,sans-serif;font-stretch:125%;font-weight:800}</style><rect width="300" height="270" fill="#F6F1E8"/><g transform="translate(15 0)"><g id="cat-mark">
+<path d="M108 198 C80 200 60 188 58 168 C57 154 68 150 73 160" fill="none" stroke="#141414" stroke-width="13" stroke-linecap="round"/>
+<g fill="#141414">
+<path d="M126 104 C104 116 92 150 94 182 C95 196 104 204 118 204 H176 C186 204 190 196 186 186 C184 170 182 150 176 128 C174 118 172 110 168 104 Z"/>
+<path d="M170 124 C190 130 206 138 218 146 C227 151 225 164 214 162 C200 158 186 152 172 148 Z"/>
+<path d="M112 70 C110 54 112 40 118 30 C126 36 132 42 136 46 C146 44 156 44 166 46 C170 40 176 34 184 30 C188 42 190 56 188 70 C192 86 186 100 172 106 C160 112 136 112 124 106 C112 100 108 86 112 70 Z"/>
+</g>
+<circle cx="136" cy="74" r="11.5" fill="#F2C94C"/><circle cx="166" cy="74" r="11.5" fill="#F2C94C"/>
+<ellipse cx="140" cy="75" rx="5.5" ry="7.5" fill="#141414"/><ellipse cx="170" cy="75" rx="5.5" ry="7.5" fill="#141414"/>
+<path d="M148 88 h6 l-3 3.5 Z" fill="#FFFFFF"/>
+<path d="M120 182 C112 168 122 156 136 162 M206 152 l4 8 M214 149 l4 8" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
+<g transform="rotate(22 236 160)">
+<path d="M222 142 H252 L248 170 H226 Z" fill="#FFFFFF" stroke="#141414" stroke-width="3.2" stroke-linejoin="round"/>
+<path d="M252 148 C262 148 262 162 250 162" fill="none" stroke="#141414" stroke-width="3.2"/>
+<path d="M224 148 H250" stroke="#141414" stroke-width="5"/>
+</g>
+<path d="M222 126 q6 4 6 12 M232 122 q6 4 6 12" fill="none" stroke="#141414" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="262" cy="182" r="3.2" fill="#141414"/><circle cx="254" cy="192" r="2.2" fill="#141414"/>
+</g></g><rect x="40" y="206" width="220" height="3" fill="#141414"/><g id="wordmark" transform="translate(62 210)" fill="#141414">
+<text x="0" y="40" class="it" font-size="46">under</text>
+<text x="114" y="44" class="rm" font-size="50">38</text>
+<text x="6" y="56" class="cap" font-size="7" letter-spacing="1">COFFEE · ONNUT 24</text></g></svg>
